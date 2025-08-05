@@ -1,0 +1,28 @@
+[project]
+name = "langgraph-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110.0",
+    "ipython>=8.37.0",
+    "langchain-community>=0.2.0",
+    "langchain-core>=0.1.46",
+    "langchain-google-genai>=2.1.8",
+    "langchain-huggingface>=0.3.1",
+    "langchain-qdrant>=0.2.0",
+    "langgraph>=0.6.3",
+    "langsmith>=0.4.10",
+    "pyowm>=3.3.0",
+    "pypdf>=3.15.0",
+    "python-docx>=1.0.1",
+    "python-multipart>=0.0.20",
+    "qdrant-client>=1.8.0",
+    "sentence-transformers>=2.6.0",
+    "setuptools<81",
+    "streamlit>=1.47.1",
+    "transformers>=4.54.1",
+    "unstructured>=0.10.30",
+    "uvicorn>=0.30.0",
+]
